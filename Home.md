@@ -6,3 +6,4 @@
 * [Fresas con mascarpone](https://github.com/crisfg86/recetas/wiki/Fresas-con-mascarpone)
 * [Gyozas](https://github.com/crisfg86/recetas/wiki/Gyozas)
 * [Hojaldre de salmón](https://github.com/crisfg86/recetas/wiki/Hojaldre-de-salm%C3%B3n)
+* [Humus](https://github.com/crisfg86/recetas/wiki/Humus)
