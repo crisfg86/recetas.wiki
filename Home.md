@@ -2,6 +2,7 @@
 
 * [Arroz japonés](https://github.com/crisfg86/recetas/wiki/Arroz-japon%C3%A9s)
 * [Canelones de pollo](https://github.com/crisfg86/recetas/wiki/Canelones-de-pollo-El-Comidista)
+* [Costillar de cordero asado](https://github.com/crisfg86/recetas/wiki/Costillar-de-cordero-asado)
 * [Ensalada de espinacas con caracolas rellenas de ricota y albahaca](https://github.com/crisfg86/recetas/wiki/Ensalada-de-espinacas-con-caracolas-rellenas-de-ricota-y-albahaca)
 * [Fresas con mascarpone](https://github.com/crisfg86/recetas/wiki/Fresas-con-mascarpone)
 * [Gyozas](https://github.com/crisfg86/recetas/wiki/Gyozas)
