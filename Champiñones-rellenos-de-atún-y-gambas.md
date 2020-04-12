@@ -1,6 +1,6 @@
 Receta de Tensi. Kudos para ella!
 
-##Ingredientes
+## Ingredientes
 
 * 200 g de champiñones. Si son grandes mejor, si no tampoco pasa nada
 * 6 langostinos
