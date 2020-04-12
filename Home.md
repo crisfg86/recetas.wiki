@@ -15,6 +15,7 @@
 * [Gyozas 🦄](https://github.com/crisfg86/recetas/wiki/Gyozas)
 * [Hojaldre de salmón](https://github.com/crisfg86/recetas/wiki/Hojaldre-de-salm%C3%B3n)
 * [Humus](https://github.com/crisfg86/recetas/wiki/Humus)
+* [Masa de tartaletas](https://github.com/crisfg86/recetas/wiki/Masa-de-tartaletas)
 * [Patatas con mojo picón](https://github.com/crisfg86/recetas/wiki/Patatas-con-mojo-pic%C3%B3n)
 * [Paté de aceitunas 🦄](https://github.com/crisfg86/recetas/wiki/Pat%C3%A9-de-aceitunas/)
 * [Pollo Kiev](https://github.com/crisfg86/recetas/wiki/Pollo-Kiev)
