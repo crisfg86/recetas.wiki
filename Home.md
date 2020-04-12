@@ -20,5 +20,6 @@
 * [Patatas con mojo picón](https://github.com/crisfg86/recetas/wiki/Patatas-con-mojo-pic%C3%B3n)
 * [Paté de aceitunas 🦄](https://github.com/crisfg86/recetas/wiki/Pat%C3%A9-de-aceitunas/)
 * [Pollo Kiev](https://github.com/crisfg86/recetas/wiki/Pollo-Kiev)
+* [Sandwitch de pesto y mozarella](https://github.com/crisfg86/recetas/wiki/Sandwitch-de-pesto-y-mozarella)
 * [Tostadas golfas 🦄](https://github.com/crisfg86/recetas/wiki/Tostadas-golfas)
 * [Tostaditas de brioche con paté de aceitunas e higos 🦄](https://github.com/crisfg86/recetas/wiki/Tostaditas-de-brioche-con-pat%C3%A9-de-aceitunas-e-higos-secos)
