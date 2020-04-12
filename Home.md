@@ -11,6 +11,6 @@
 * [Hojaldre de salmón](https://github.com/crisfg86/recetas/wiki/Hojaldre-de-salm%C3%B3n)
 * [Humus](https://github.com/crisfg86/recetas/wiki/Humus)
 * [Patatas con mojo picón](https://github.com/crisfg86/recetas/wiki/Patatas-con-mojo-pic%C3%B3n)
-* [Paté de aceitunas](https://gastronomiaycia.republica.com/2010/07/14/pate-de-aceitunas-verdes/)
+* [Paté de aceitunas](https://github.com/crisfg86/recetas/wiki/Pat%C3%A9-de-aceitunas/)
 * [Pollo Kiev](https://github.com/crisfg86/recetas/wiki/Pollo-Kiev)
 * [Tostadas golfas](https://github.com/crisfg86/recetas/wiki/Tostadas-golfas)
