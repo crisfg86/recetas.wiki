@@ -10,5 +10,6 @@
 * [Gyozas](https://github.com/crisfg86/recetas/wiki/Gyozas)
 * [Hojaldre de salmón](https://github.com/crisfg86/recetas/wiki/Hojaldre-de-salm%C3%B3n)
 * [Humus](https://github.com/crisfg86/recetas/wiki/Humus)
+* [Patatas con mojo picón](https://github.com/crisfg86/recetas/wiki/Patatas-con-mojo-pic%C3%B3n)
 * [Pollo Kiev](https://github.com/crisfg86/recetas/wiki/Pollo-Kiev)
 * [Tostadas golfas](https://github.com/crisfg86/recetas/wiki/Tostadas-golfas)
