@@ -2,6 +2,7 @@
 
 * [Aceitunas rellenas de queso y tomate 🦄](https://github.com/crisfg86/recetas/wiki/Aceitunas-rellenas-de-queso-y-tomate)
 * [Aguja de cerdo asada al horno](https://github.com/crisfg86/recetas/wiki/Aguja-de-cerdo-asada-al-horno)
+* [Almogrote. Paté de queso canario](https://github.com/crisfg86/recetas/wiki/Almogrote.-Pat%C3%A9-de-queso-canario)
 * [Arándanos helados con natillas 🦄](https://github.com/crisfg86/recetas/wiki/Ar%C3%A1ndanos-helados-con-natillas)
 * [Arroz japonés 🦄](https://github.com/crisfg86/recetas/wiki/Arroz-japon%C3%A9s)
 * [Canelones de pollo](https://github.com/crisfg86/recetas/wiki/Canelones-de-pollo-El-Comidista)
