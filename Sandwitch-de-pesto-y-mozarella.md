@@ -4,7 +4,7 @@ De unos vídeos de recetas que nos pasó Vir
 
 * Pan de molde
 * Una bola de mozarella fresca
-* Salsa pesto. Receta aquí
+* Salsa pesto. Receta [aquí](https://github.com/crisfg86/recetas/wiki/Salsa-pesto)
 * Un tomate que esté bueno para comer
 * Aceite de oliva
 
