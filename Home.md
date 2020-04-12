@@ -20,3 +20,4 @@
 * [Paté de aceitunas 🦄](https://github.com/crisfg86/recetas/wiki/Pat%C3%A9-de-aceitunas/)
 * [Pollo Kiev](https://github.com/crisfg86/recetas/wiki/Pollo-Kiev)
 * [Tostadas golfas 🦄](https://github.com/crisfg86/recetas/wiki/Tostadas-golfas)
+* [Tostaditas de brioche con paté de aceitunas e higos 🦄](https://github.com/crisfg86/recetas/wiki/Tostaditas-de-brioche-con-pat%C3%A9-de-aceitunas-e-higos-secos)
