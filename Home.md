@@ -1,5 +1,6 @@
 # Recopilación de recetas que nos gustan
 
+* [Aguja de cerdo asada al horno](https://github.com/crisfg86/recetas/wiki/Aguja-de-cerdo-asada-al-horno)
 * [Arándanos helados con natillas](https://github.com/crisfg86/recetas/wiki/Ar%C3%A1ndanos-helados-con-natillas)
 * [Arroz japonés](https://github.com/crisfg86/recetas/wiki/Arroz-japon%C3%A9s)
 * [Canelones de pollo](https://github.com/crisfg86/recetas/wiki/Canelones-de-pollo-El-Comidista)
