@@ -19,7 +19,7 @@
 * [Masa de tartaletas](https://github.com/crisfg86/recetas/wiki/Masa-de-tartaletas)
 * [Patatas con mojo picón](https://github.com/crisfg86/recetas/wiki/Patatas-con-mojo-pic%C3%B3n)
 * [Paté de aceitunas 🦄](https://github.com/crisfg86/recetas/wiki/Pat%C3%A9-de-aceitunas/)
-* [Pollo al limón estilo chino 🦄] (https://github.com/crisfg86/recetas/wiki/Pollo-al-lim%C3%B3n-estilo-chino)
+* [Pollo al limón estilo chino 🦄](https://github.com/crisfg86/recetas/wiki/Pollo-al-lim%C3%B3n-estilo-chino)
 * [Pollo Kiev](https://github.com/crisfg86/recetas/wiki/Pollo-Kiev)
 * [Salsa pesto](https://github.com/crisfg86/recetas/wiki/Salsa-pesto)
 * [Sandwitch de pesto y mozarella](https://github.com/crisfg86/recetas/wiki/Sandwitch-de-pesto-y-mozarella)
