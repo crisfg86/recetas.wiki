@@ -14,6 +14,7 @@
 * [Ensalada de espinacas con caracolas rellenas de ricota y albahaca](https://github.com/crisfg86/recetas/wiki/Ensalada-de-espinacas-con-caracolas-rellenas-de-ricota-y-albahaca)
 * [Fresas con mascarpone](https://github.com/crisfg86/recetas/wiki/Fresas-con-mascarpone)
 * [Gyozas](https://github.com/crisfg86/recetas/wiki/Gyozas)
+* [Gyozas fritas de setas](https://github.com/crisfg86/recetas/wiki/Gyozas-fritas-de-setas)
 * [Hojaldre de salmón](https://github.com/crisfg86/recetas/wiki/Hojaldre-de-salm%C3%B3n)
 * [Humus](https://github.com/crisfg86/recetas/wiki/Humus)
 * [Lazos de hojaldre, panceta y espárragos 🦄](https://github.com/crisfg86/recetas/wiki/Lazos-de-hojaldre,-panceta-y-esp%C3%A1rragos)
