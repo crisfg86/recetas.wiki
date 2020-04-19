@@ -15,6 +15,7 @@
 * [Gyozas](https://github.com/crisfg86/recetas/wiki/Gyozas)
 * [Hojaldre de salmón](https://github.com/crisfg86/recetas/wiki/Hojaldre-de-salm%C3%B3n)
 * [Humus](https://github.com/crisfg86/recetas/wiki/Humus)
+* [Lazos de hojaldre, panceta y espárragos 🦄](https://github.com/crisfg86/recetas/wiki/Lazos-de-hojaldre,-panceta-y-esp%C3%A1rragos)
 * [Macarons de champiñón con queso y salmón 🦄](https://github.com/crisfg86/recetas/wiki/Macarons-de-champi%C3%B1ones-con-queso-y-salm%C3%B3n)
 * [Masa de tartaletas](https://github.com/crisfg86/recetas/wiki/Masa-de-tartaletas)
 * [Patatas con mojo picón](https://github.com/crisfg86/recetas/wiki/Patatas-con-mojo-pic%C3%B3n)
