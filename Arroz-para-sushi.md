@@ -2,7 +2,7 @@ Del libro de Marta Carnicero
 
 ### Ingredientes
 
-- 500 g de arroz cocido a la forma japonesa (https://github.com/crisfg86/recetas/wiki/Arroz-blanco-japon%C3%A9s)
+- 500 g de arroz cocido a la forma japonesa [Receta aquí](https://github.com/crisfg86/recetas/wiki/Arroz-blanco-japon%C3%A9s)
 - 80 ml de vinagre de arroz
 - 50 g de azúcar
 - 1 cucharadita de sal
