@@ -26,6 +26,7 @@
 * [Pollo al limón estilo chino 🦄](https://github.com/crisfg86/recetas/wiki/Pollo-al-lim%C3%B3n-estilo-chino)
 * [Pollo Kiev](https://github.com/crisfg86/recetas/wiki/Pollo-Kiev)
 * [Salsa pesto](https://github.com/crisfg86/recetas/wiki/Salsa-pesto)
+* [Salteado oriental](https://github.com/crisfg86/recetas/wiki/Salteado-oriental-de-pollo-con-ajos-tiernos)
 * [Sandwitch de pesto y mozarella](https://github.com/crisfg86/recetas/wiki/Sandwitch-de-pesto-y-mozarella)
 * [Tostadas golfas 🦄](https://github.com/crisfg86/recetas/wiki/Tostadas-golfas)
 * [Tostaditas de brioche con paté de aceitunas e higos 🦄](https://github.com/crisfg86/recetas/wiki/Tostaditas-de-brioche-con-pat%C3%A9-de-aceitunas-e-higos-secos)
