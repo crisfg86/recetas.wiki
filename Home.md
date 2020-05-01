@@ -25,6 +25,7 @@
 * [Paté de aceitunas](https://github.com/crisfg86/recetas/wiki/Pat%C3%A9-de-aceitunas/)
 * [Pollo al limón estilo chino 🦄](https://github.com/crisfg86/recetas/wiki/Pollo-al-lim%C3%B3n-estilo-chino)
 * [Pollo Kiev](https://github.com/crisfg86/recetas/wiki/Pollo-Kiev)
+* [Rosti de patata](https://github.com/crisfg86/recetas/wiki/Rosti-de-patata)
 * [Salsa pesto](https://github.com/crisfg86/recetas/wiki/Salsa-pesto)
 * [Salteado oriental](https://github.com/crisfg86/recetas/wiki/Salteado-oriental-de-pollo-con-ajos-tiernos)
 * [Sandwitch de pesto y mozarella](https://github.com/crisfg86/recetas/wiki/Sandwitch-de-pesto-y-mozarella)
