@@ -20,6 +20,7 @@
 * [Hojaldre de salmón](https://github.com/crisfg86/recetas/wiki/Hojaldre-de-salm%C3%B3n)
 * [Hornazo](https://github.com/crisfg86/recetas/wiki/Hornazo)
 * [Humus](https://github.com/crisfg86/recetas/wiki/Humus)
+* [Judías verdes con aliño de aceitunas](https://github.com/crisfg86/recetas/wiki/Jud%C3%ADas-verdes-con-ali%C3%B1o-de-aceitunas)
 * [Lazos de hojaldre, panceta y espárragos 🦄](https://github.com/crisfg86/recetas/wiki/Lazos-de-hojaldre,-panceta-y-esp%C3%A1rragos)
 * [Macarons de champiñón con queso y salmón 🦄](https://github.com/crisfg86/recetas/wiki/Macarons-de-champi%C3%B1ones-con-queso-y-salm%C3%B3n)
 * [Masa de tartaletas](https://github.com/crisfg86/recetas/wiki/Masa-de-tartaletas)
