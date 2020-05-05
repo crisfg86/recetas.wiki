@@ -12,6 +12,7 @@
 * [Dorada con setas y piñones]()
 * [Ensalada césar 🦄](https://github.com/crisfg86/recetas/wiki/Ensalada-c%C3%A9sar)
 * [Ensalada de espinacas con caracolas rellenas de ricota y albahaca](https://github.com/crisfg86/recetas/wiki/Ensalada-de-espinacas-con-caracolas-rellenas-de-ricota-y-albahaca)
+* [Ensalada de judías verdes con aliño de mantequilla](https://github.com/crisfg86/recetas/wiki/Ensalada-de-jud%C3%ADas-verdes-con-ali%C3%B1o-de-mantequilla)
 * [Fresas con mascarpone](https://github.com/crisfg86/recetas/wiki/Fresas-con-mascarpone)
 * [Gratinado de pasta con brócoli](https://github.com/crisfg86/recetas/wiki/Gratinado-de-pasta-con-br%C3%B3coli-y-pi%C3%B1ones)
 * [Gyozas](https://github.com/crisfg86/recetas/wiki/Gyozas)
