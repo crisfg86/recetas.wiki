@@ -1,0 +1,1 @@
+https://github.com/crisfg86/recetas/wiki/Ensalada-de-esp%C3%A1rragos-con-salm%C3%B3n
