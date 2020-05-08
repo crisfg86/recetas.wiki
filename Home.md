@@ -11,6 +11,7 @@
 * [Crema de champiñones 🦄](https://github.com/crisfg86/recetas/wiki/Crema-de-champi%C3%B1ones)
 * [Dorada con setas y piñones]()
 * [Ensalada césar 🦄](https://github.com/crisfg86/recetas/wiki/Ensalada-c%C3%A9sar)
+* [Ensalada de espárragos](https://github.com/crisfg86/recetas/wiki/Ensalada-de-esp%C3%A1rragos-con-salm%C3%B3n)
 * [Ensalada de espinacas con caracolas rellenas de ricota y albahaca](https://github.com/crisfg86/recetas/wiki/Ensalada-de-espinacas-con-caracolas-rellenas-de-ricota-y-albahaca)
 * [Ensalada de judías verdes con aliño de mantequilla](https://github.com/crisfg86/recetas/wiki/Ensalada-de-jud%C3%ADas-verdes-con-ali%C3%B1o-de-mantequilla)
 * [Espárragos verdes al horno](https://github.com/crisfg86/recetas/wiki/Esp%C3%A1rragos-verdes-al-horno)
