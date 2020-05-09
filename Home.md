@@ -14,6 +14,7 @@
 * [Ensalada de espárragos y salmón](https://github.com/crisfg86/recetas/wiki/Ensalada-de-esp%C3%A1rragos-con-salm%C3%B3n)
 * [Ensalada de espinacas con caracolas rellenas de ricota y albahaca](https://github.com/crisfg86/recetas/wiki/Ensalada-de-espinacas-con-caracolas-rellenas-de-ricota-y-albahaca)
 * [Ensalada de judías verdes con aliño de mantequilla](https://github.com/crisfg86/recetas/wiki/Ensalada-de-jud%C3%ADas-verdes-con-ali%C3%B1o-de-mantequilla)
+* [Escabeche de pavo para ensalada](https://github.com/crisfg86/recetas/wiki/Escabeche-de-pavo-para-ensalada)
 * [Espárragos verdes al horno](https://github.com/crisfg86/recetas/wiki/Esp%C3%A1rragos-verdes-al-horno)
 * [Fresas con mascarpone](https://github.com/crisfg86/recetas/wiki/Fresas-con-mascarpone)
 * [Gratinado de pasta con brócoli](https://github.com/crisfg86/recetas/wiki/Gratinado-de-pasta-con-br%C3%B3coli-y-pi%C3%B1ones)
