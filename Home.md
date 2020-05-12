@@ -32,6 +32,7 @@
 * [Patatas con mojo picón](https://github.com/crisfg86/recetas/wiki/Patatas-con-mojo-pic%C3%B3n)
 * [Paté de aceitunas](https://github.com/crisfg86/recetas/wiki/Pat%C3%A9-de-aceitunas/)
 * [Paté de espárragos con almendras](https://github.com/crisfg86/recetas/wiki/Pat%C3%A9-de-esp%C3%A1rragos-y-almendras)
+* [Pechuas de pollo con pimientos asados](https://github.com/crisfg86/recetas/wiki/Pechugas-de-pollo-con-pimientos-asados)
 * [Pollo al limón estilo chino 🦄](https://github.com/crisfg86/recetas/wiki/Pollo-al-lim%C3%B3n-estilo-chino)
 * [Pollo Kiev](https://github.com/crisfg86/recetas/wiki/Pollo-Kiev)
 * [Rosti de patata](https://github.com/crisfg86/recetas/wiki/Rosti-de-patata)
