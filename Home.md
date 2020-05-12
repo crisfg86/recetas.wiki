@@ -4,6 +4,7 @@
 * [Aguja de cerdo asada al horno](https://github.com/crisfg86/recetas/wiki/Aguja-de-cerdo-asada-al-horno)
 * [Almogrote. Paté de queso canario 🦄](https://github.com/crisfg86/recetas/wiki/Almogrote.-Pat%C3%A9-de-queso-canario)
 * [Arroz blanco japonés](https://github.com/crisfg86/recetas/wiki/Arroz-blanco-japon%C3%A9s)
+* [Arroz para sushi](https://github.com/crisfg86/recetas/wiki/Arroz-para-sushi)
 * [Canelones de pollo](https://github.com/crisfg86/recetas/wiki/Canelones-de-pollo-El-Comidista)
 * [Champiñones rellenos de atún y gambas](https://github.com/crisfg86/recetas/wiki/Champi%C3%B1ones-rellenos-de-at%C3%BAn-y-gambas)
 * [Champiñones thai a la barbacoa 🦄](https://github.com/crisfg86/recetas/wiki/Champi%C3%B1ones-thai-a-la-barbacoa)
