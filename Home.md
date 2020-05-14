@@ -43,5 +43,6 @@
 * [Sandwitch de pesto y mozarella](https://github.com/crisfg86/recetas/wiki/Sandwitch-de-pesto-y-mozarella)
 * [Tostadas golfas 🦄](https://github.com/crisfg86/recetas/wiki/Tostadas-golfas)
 * [Tostaditas de brioche con paté de aceitunas e higos 🦄](https://github.com/crisfg86/recetas/wiki/Tostaditas-de-brioche-con-pat%C3%A9-de-aceitunas-e-higos-secos)
+* [Untable de guisantes con yogur y limón](https://github.com/crisfg86/recetas/wiki/Untable-de-guisantes,-yogurt-y-lim%C3%B3n)
 
 # [Postres](https://github.com/crisfg86/recetas/wiki/Postres)
