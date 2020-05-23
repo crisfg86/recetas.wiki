@@ -3,4 +3,5 @@
 * [Natillas](https://github.com/crisfg86/recetas/wiki/Natillas)
 * [Polos de albaricoque y yogur griego](https://github.com/crisfg86/recetas/wiki/Polos-de-albaricoque-y-yogur-griego)
 * [Tarta de cerezas](https://github.com/crisfg86/recetas/wiki/Tarta-de-cerezas)
+* [Tarta de chocolate con mouse de chocolate](https://github.com/crisfg86/recetas/wiki/Tarta-de-chocolate-con-mouse-de-chocholate)
 * [Tarta Sacher de Paco Torreblanca](https://gastronomiaycia.republica.com/2008/02/06/tarta-sacher-de-paco-torreblanca/)
