@@ -12,7 +12,7 @@ Receta del libro de Robin Food
 
 ### Elaboración
 
-3. Pelar las patatas y cortarlas en rodajas gruesas, ponerlas a cocer en agua con sal durante 30 minutos aprox, dependiendo del grosor
+1. Pelar las patatas y cortarlas en rodajas gruesas, ponerlas a cocer en agua con sal durante 30 minutos aprox, dependiendo del grosor
 1. Templar los muslos en el microondas, escurrir y reservar la grasa. Separar la carne del hueso y laminarla.
 2. Precalentar el horno a 200º, con el gratinador encendido
 4. En una cacerola, calentar la mantequilla y la nata
