@@ -2,6 +2,7 @@
 * [Galletas PIMs](https://github.com/crisfg86/recetas/wiki/Galletas-PIMs)
 * [Natillas](https://github.com/crisfg86/recetas/wiki/Natillas)
 * [Polos de albaricoque y yogur griego](https://github.com/crisfg86/recetas/wiki/Polos-de-albaricoque-y-yogur-griego)
+* [Layer cake de limón y arándanos](https://github.com/crisfg86/recetas/wiki/Layer-cake-de-lim%C3%B3n-y-ar%C3%A1ndanos)
 * [Tarta de cerezas](https://github.com/crisfg86/recetas/wiki/Tarta-de-cerezas)
 * [Tarta de chocolate con mouse de chocolate](https://github.com/crisfg86/recetas/wiki/Tarta-de-chocolate-con-mouse-de-chocholate)
 * [Tarta Sacher de Paco Torreblanca](https://gastronomiaycia.republica.com/2008/02/06/tarta-sacher-de-paco-torreblanca/)
