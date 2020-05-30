@@ -1,8 +1,8 @@
 Receta de El Comidista
 
-###Ingredientes
+### Ingredientes
 
-####Para 2 personas
+#### Para 2 personas
 
 * 8 espárragos blancos frescos
 * 20 g de mantequilla
