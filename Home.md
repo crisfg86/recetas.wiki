@@ -17,6 +17,7 @@
 * [Ensalada de judías verdes con aliño de mantequilla](https://github.com/crisfg86/recetas/wiki/Ensalada-de-jud%C3%ADas-verdes-con-ali%C3%B1o-de-mantequilla)
 * [Escabeche de pavo para ensalada](https://github.com/crisfg86/recetas/wiki/Escabeche-de-pavo-para-ensalada)
 * [Espárragos blancos en salsa Mernier](https://github.com/crisfg86/recetas/wiki/Esp%C3%A1rragos-blancos-asados-con-salsa-Menier)
+* [Espárragos al horno con jamón y huevo](https://github.com/crisfg86/recetas/wiki/Esp%C3%A1rragos-al-horno-con-jam%C3%B3n-y-huevo)
 * [Espárragos verdes al horno](https://github.com/crisfg86/recetas/wiki/Esp%C3%A1rragos-verdes-al-horno)
 * [Espinacas salteadas con frutos secos](https://github.com/crisfg86/recetas/wiki/Espinacas-salteadas-con-frutos-secos)
 * [Fresas con mascarpone](https://github.com/crisfg86/recetas/wiki/Fresas-con-mascarpone)
