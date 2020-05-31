@@ -40,6 +40,7 @@
 * [Pechugas de pollo con pimientos asados](https://github.com/crisfg86/recetas/wiki/Pechugas-de-pollo-con-pimientos-asados)
 * [Pollo al limón estilo chino](https://github.com/crisfg86/recetas/wiki/Pollo-al-lim%C3%B3n-estilo-chino)
 * [Pollo Kiev](https://github.com/crisfg86/recetas/wiki/Pollo-Kiev)
+* [Pollo pibil](https://github.com/crisfg86/recetas/wiki/Pollo-pibil)
 * [Rosti de patata](https://github.com/crisfg86/recetas/wiki/Rosti-de-patata)
 * [Salsa pesto](https://github.com/crisfg86/recetas/wiki/Salsa-pesto)
 * [Salteado oriental](https://github.com/crisfg86/recetas/wiki/Salteado-oriental-de-pollo-con-ajos-tiernos)
