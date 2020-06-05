@@ -1,3 +1,4 @@
+* [Batido de fresas, arándanos y frambuesas](https://github.com/crisfg86/recetas/wiki/Batido-de-fresas,-frambuesas-y-ar%C3%A1ndanos)
 * [Fresas con mascarpone](https://github.com/crisfg86/recetas/wiki/Fresas-con-mascarpone)
 * [Galletas PIMs](https://github.com/crisfg86/recetas/wiki/Galletas-PIMs)
 * [Natillas](https://github.com/crisfg86/recetas/wiki/Natillas)
