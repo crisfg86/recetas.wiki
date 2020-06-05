@@ -1,6 +1,7 @@
 # Recopilación de recetas que nos gustan
 
 * [Aceitunas rellenas de queso y tomate 🦄](https://github.com/crisfg86/recetas/wiki/Aceitunas-rellenas-de-queso-y-tomate)
+* [Aguacates caprese](https://github.com/crisfg86/recetas/wiki/Aguacates-caprese)
 * [Aguja de cerdo asada al horno](https://github.com/crisfg86/recetas/wiki/Aguja-de-cerdo-asada-al-horno)
 * [Almogrote. Paté de queso canario 🦄](https://github.com/crisfg86/recetas/wiki/Almogrote.-Pat%C3%A9-de-queso-canario)
 * [Arroz blanco japonés](https://github.com/crisfg86/recetas/wiki/Arroz-blanco-japon%C3%A9s)
