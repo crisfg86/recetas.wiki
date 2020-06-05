@@ -16,7 +16,11 @@ Receta del libro de Robin Food
 ## Elaboración
 
 Preparar apetitosas tostas, saladas y dulces, dispuestas de la siguiente manera
+
 Aguacate con lascas de anguila ahumada y cebolleta roja en tiras
+
 Mantequilla + miel + lonchacas finas de queso
+
 Foie gras + higos naturales + hojas de rúcula
+
 Rocialarlas con aceite de oliva
