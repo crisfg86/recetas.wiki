@@ -2,7 +2,7 @@ De El Comidista, originalmente aquí: https://elcomidista.elpais.com/elcomidista
 
 ### Ingredientes
 
-####Para dos batidos
+#### Para dos batidos
 
 * 100 g de frambuesas (guardar 4 para decorar)
 * 80 g de arándanos (guardar 4 para decorar)
@@ -12,7 +12,7 @@ De El Comidista, originalmente aquí: https://elcomidista.elpais.com/elcomidista
 * 1 vaina de vainilla
 * 2 cucharadas de azúcar moreno
 
-###Preparación
+### Preparación
 
 1.Calentar la mitad de la leche hasta que esté templada. Rascar las semillas de la vaina de vainilla y añadirlas a la leche junto con la vaina vacía. Apagar el fuego y dejar infusionar tapado durante 20 minutos.
 2.Lavar bien toda la fruta. Retirar el pedúnculo de las fresas y cortarlas en cuatro. Ponerlas a macerar 10 minutos en una cucharada de azúcar moreno junto con las frambuesas.
