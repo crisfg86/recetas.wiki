@@ -35,6 +35,7 @@
 * [Lazos de hojaldre, panceta y espárragos](https://github.com/crisfg86/recetas/wiki/Lazos-de-hojaldre,-panceta-y-esp%C3%A1rragos)
 * [Macarons de champiñón con queso y salmón 🦄](https://github.com/crisfg86/recetas/wiki/Macarons-de-champi%C3%B1ones-con-queso-y-salm%C3%B3n)
 * [Masa de tartaletas](https://github.com/crisfg86/recetas/wiki/Masa-de-tartaletas)
+* [Merluza con mojo de perejil](https://github.com/crisfg86/recetas/wiki/Merluza-con-mojo-de-perejil)
 * [Parmentier de confit de pato](https://github.com/crisfg86/recetas/wiki/Parmentier-de-confit-de-pato)
 * [Pasta con langostinos, tomate seco y limón](https://github.com/crisfg86/recetas/wiki/Pasta-con-langostinos,-tomate-seco-y-lim%C3%B3n)
 * [Patatas con mojo picón](https://github.com/crisfg86/recetas/wiki/Patatas-con-mojo-pic%C3%B3n)
