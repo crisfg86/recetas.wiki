@@ -5,7 +5,7 @@ Del libro de Robin Food
 * 4 raciones de merluza de 180 gr
 * 1 calabacín picado en dados
 
-Para el mojo
+##### Para el mojo
 
 * 50 g de hojas de perejil
 * 25 g de piñones
@@ -17,7 +17,7 @@ Para el mojo
 * Pimienta negra
 * Sal
 
-Para el refrito
+##### Para el refrito
 
 * 1/2 diente de ajo
 * Cayena
