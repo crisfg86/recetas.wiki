@@ -8,6 +8,7 @@
 * [Arroz frito tres delicias](https://github.com/crisfg86/recetas/wiki/Arroz-frito-tres-delicias)
 * [Arroz para sushi](https://github.com/crisfg86/recetas/wiki/Arroz-para-sushi)
 * [Canelones de pollo](https://github.com/crisfg86/recetas/wiki/Canelones-de-pollo-El-Comidista)
+* [Champiñones crudos en ensalda](https://github.com/crisfg86/recetas/wiki/Champi%C3%B1ones-crudos-en-ensalada-con-idiaz%C3%A1bal)
 * [Champiñones rellenos de atún y gambas](https://github.com/crisfg86/recetas/wiki/Champi%C3%B1ones-rellenos-de-at%C3%BAn-y-gambas)
 * [Champiñones thai a la barbacoa](https://github.com/crisfg86/recetas/wiki/Champi%C3%B1ones-thai-a-la-barbacoa)
 * [Costillar de cordero asado](https://github.com/crisfg86/recetas/wiki/Costillar-de-cordero-asado)
