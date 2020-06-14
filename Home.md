@@ -11,6 +11,7 @@
 * [Bocadillo de lacón, manzana y queso](https://github.com/crisfg86/recetas/wiki/Bocadillo-de-queso,-lac%C3%B3n-y-manzana)
 * [Bonito con tomate](https://github.com/crisfg86/recetas/wiki/Bonito-con-tomate)
 * [Canelones de pollo](https://github.com/crisfg86/recetas/wiki/Canelones-de-pollo-El-Comidista)
+* [Champiñones a la plancha con vinagreta](https://github.com/crisfg86/recetas/wiki/Champi%C3%B1ones-a-la-plancha-con-vinagreta)
 * [Champiñones crudos en ensalda](https://github.com/crisfg86/recetas/wiki/Champi%C3%B1ones-crudos-en-ensalada-con-idiaz%C3%A1bal)
 * [Champiñones rellenos de atún y gambas](https://github.com/crisfg86/recetas/wiki/Champi%C3%B1ones-rellenos-de-at%C3%BAn-y-gambas)
 * [Champiñones thai a la barbacoa](https://github.com/crisfg86/recetas/wiki/Champi%C3%B1ones-thai-a-la-barbacoa)
