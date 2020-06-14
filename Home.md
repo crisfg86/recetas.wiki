@@ -57,7 +57,7 @@
 * [Pollo pibil](https://github.com/crisfg86/recetas/wiki/Pollo-pibil)
 * [Rosti de patata](https://github.com/crisfg86/recetas/wiki/Rosti-de-patata)
 * [Salsa pesto](https://github.com/crisfg86/recetas/wiki/Salsa-pesto)
-* [Salteado oriental](https://github.com/crisfg86/recetas/wiki/Salteado-oriental-de-pollo-con-ajos-tiernos)
+* [Salteado oriental de pollo con ajos tiernos](https://github.com/crisfg86/recetas/wiki/Salteado-oriental-de-pollo-con-ajos-tiernos)
 * [Sandwitch de pesto y mozarella](https://github.com/crisfg86/recetas/wiki/Sandwitch-de-pesto-y-mozarella)
 * [Tostadas golfas 🦄](https://github.com/crisfg86/recetas/wiki/Tostadas-golfas)
 * [Tagliatelle con cecina y guisantes](https://github.com/crisfg86/recetas/wiki/Tagliatelle-con-cecina-y-guisantes)
