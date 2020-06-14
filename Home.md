@@ -27,6 +27,7 @@
 * [Espárragos verdes al horno](https://github.com/crisfg86/recetas/wiki/Esp%C3%A1rragos-verdes-al-horno)
 * [Espinacas salteadas con frutos secos](https://github.com/crisfg86/recetas/wiki/Espinacas-salteadas-con-frutos-secos)
 * [Fresas con mascarpone](https://github.com/crisfg86/recetas/wiki/Fresas-con-mascarpone)
+* [Garbanzos con espinacas, piñones, pasas y butifarra](https://github.com/crisfg86/recetas/wiki/Garbanzos-con-espinacas,-pasas,-pi%C3%B1ones-y-butifarra)
 * [Gratinado de pasta con brócoli](https://github.com/crisfg86/recetas/wiki/Gratinado-de-pasta-con-br%C3%B3coli-y-pi%C3%B1ones)
 * [Gyozas](https://github.com/crisfg86/recetas/wiki/Gyozas)
 * [Gyozas fritas de setas](https://github.com/crisfg86/recetas/wiki/Gyozas-fritas-de-setas)
