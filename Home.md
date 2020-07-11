@@ -16,7 +16,8 @@
 * [Champiñones rellenos de atún y gambas](https://github.com/crisfg86/recetas/wiki/Champi%C3%B1ones-rellenos-de-at%C3%BAn-y-gambas)
 * [Champiñones thai a la barbacoa](https://github.com/crisfg86/recetas/wiki/Champi%C3%B1ones-thai-a-la-barbacoa)
 * [Costillar de cordero asado](https://github.com/crisfg86/recetas/wiki/Costillar-de-cordero-asado)
-* [Crema de champiñones](https://github.com/crisfg86/recetas/wiki/Crema-de-champi%C3%B1ones)
+* [Costillas coreanas con pera y soja] (https://github.com/crisfg86/recetas/wiki/Costillas-coreanas-con-pera-y-soja
+* [Crema de champiñones](https://github.com/crisfg86/recetas/wiki/Crema-de-champi%C3%B1ones))
 * [Crema de lentejas](https://github.com/crisfg86/recetas/wiki/Crema-de-lentejas)
 * [Dorada con setas y piñones](https://github.com/crisfg86/recetas/wiki/Dorada-con-setas-y-pi%C3%B1ones)
 * [Ensalada césar](https://github.com/crisfg86/recetas/wiki/Ensalada-c%C3%A9sar)
@@ -36,6 +37,7 @@
 * [Gyozas](https://github.com/crisfg86/recetas/wiki/Gyozas)
 * [Gyozas fritas de setas](https://github.com/crisfg86/recetas/wiki/Gyozas-fritas-de-setas)
 * [Hojaldre de salmón](https://github.com/crisfg86/recetas/wiki/Hojaldre-de-salm%C3%B3n)
+* [Hojaldre de tomate con mascarpone] (https://github.com/crisfg86/recetas/wiki/Hojaldre-de-tomate-y-mascarpone)
 * [Hornazo](https://github.com/crisfg86/recetas/wiki/Hornazo)
 * [Humus](https://github.com/crisfg86/recetas/wiki/Humus)
 * [Hummus con zanahorias cocidas](https://github.com/crisfg86/recetas/wiki/Hummus-con-zanahoria-cocida)
