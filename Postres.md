@@ -1,4 +1,5 @@
 * [Batido de fresas, arándanos y frambuesas](https://github.com/crisfg86/recetas/wiki/Batido-de-fresas,-frambuesas-y-ar%C3%A1ndanos)
+* [Brazo gitano de frambuesa y crema diplomática](https://github.com/crisfg86/recetas/wiki/Brazo-gitano-de-frambuesa-y-crema-diplom%C3%A1tica)
 * [Bizcocho para brazo gitano](https://github.com/crisfg86/recetas/wiki/Bizcocho-para-brazo-gitano)
 * [Fresas con mascarpone](https://github.com/crisfg86/recetas/wiki/Fresas-con-mascarpone)
 * [Galletas PIMs](https://github.com/crisfg86/recetas/wiki/Galletas-PIMs)
