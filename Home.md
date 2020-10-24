@@ -49,6 +49,7 @@
 * [Merluza al horno con salsa de tomate](https://github.com/crisfg86/recetas/wiki/Merluza-con-tomate-al-horno)
 * [Merluza con mojo de perejil](https://github.com/crisfg86/recetas/wiki/Merluza-con-mojo-de-perejil)
 * [Parmentier de confit de pato](https://github.com/crisfg86/recetas/wiki/Parmentier-de-confit-de-pato)
+* [Pasta con setas portobello] (https://github.com/crisfg86/recetas/wiki/Pasta-con-setas-portobelo)
 * [Pasta con langostinos, tomate seco y limón](https://github.com/crisfg86/recetas/wiki/Pasta-con-langostinos,-tomate-seco-y-lim%C3%B3n)
 * [Patatas con mojo picón](https://github.com/crisfg86/recetas/wiki/Patatas-con-mojo-pic%C3%B3n)
 * [Paté de aceitunas](https://github.com/crisfg86/recetas/wiki/Pat%C3%A9-de-aceitunas/)
