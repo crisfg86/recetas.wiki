@@ -57,6 +57,7 @@
 * [Paté de aceitunas](https://github.com/crisfg86/recetas/wiki/Pat%C3%A9-de-aceitunas/)
 * [Paté de espárragos con almendras](https://github.com/crisfg86/recetas/wiki/Pat%C3%A9-de-esp%C3%A1rragos-y-almendras)
 * [Pechugas de pollo con pimientos asados](https://github.com/crisfg86/recetas/wiki/Pechugas-de-pollo-con-pimientos-asados)
+* [Pollo a la parmesana](https://github.com/crisfg86/recetas/wiki/Pollo-a-la-parmesana)
 * [Pollo al limón estilo chino](https://github.com/crisfg86/recetas/wiki/Pollo-al-lim%C3%B3n-estilo-chino)
 * [Pollo con manzana a la cerveza](https://github.com/crisfg86/recetas/wiki/Pollo-con-manzana-a-la-cerveza)
 * [Pollo Kiev](https://github.com/crisfg86/recetas/wiki/Pollo-Kiev)
