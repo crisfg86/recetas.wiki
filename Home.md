@@ -10,6 +10,7 @@
 * [Bikini de brie, chocolate y fresas](https://github.com/crisfg86/recetas/wiki/Bikini-de-brie,-chocolate-y-fresas)
 * [Bocadillo de lacón, manzana y queso](https://github.com/crisfg86/recetas/wiki/Bocadillo-de-queso,-lac%C3%B3n-y-manzana)
 * [Bonito con tomate](https://github.com/crisfg86/recetas/wiki/Bonito-con-tomate)
+* [Brócoli al vapor con setas y salsa de soja](https://github.com/crisfg86/recetas/wiki/Br%C3%B3coli-al-vapor-con-setas,-bacon-y-salsa-de-soja)
 * [Canelones de pollo](https://github.com/crisfg86/recetas/wiki/Canelones-de-pollo-El-Comidista)
 * [Champiñones a la plancha con vinagreta](https://github.com/crisfg86/recetas/wiki/Champi%C3%B1ones-a-la-plancha-con-vinagreta)
 * [Champiñones crudos en ensalda](https://github.com/crisfg86/recetas/wiki/Champi%C3%B1ones-crudos-en-ensalada-con-idiaz%C3%A1bal)
