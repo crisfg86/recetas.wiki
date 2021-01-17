@@ -69,5 +69,6 @@
 * [Tagliatelle con cecina y guisantes](https://github.com/crisfg86/recetas/wiki/Tagliatelle-con-cecina-y-guisantes)
 * [Tostaditas de brioche con paté de aceitunas e higos](https://github.com/crisfg86/recetas/wiki/Tostaditas-de-brioche-con-pat%C3%A9-de-aceitunas-e-higos-secos)
 * [Untable de guisantes con yogur y limón](https://github.com/crisfg86/recetas/wiki/Untable-de-guisantes,-yogurt-y-lim%C3%B3n)
+* [Verduritas rehogadas](https://github.com/crisfg86/recetas/wiki/Verduritas-rehogadas)
 
 # [Postres](https://github.com/crisfg86/recetas/wiki/Postres)
