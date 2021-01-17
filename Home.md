@@ -44,6 +44,7 @@
 * [Hummus](https://github.com/crisfg86/recetas/wiki/Humus)
 * [Hummus con zanahorias cocidas](https://github.com/crisfg86/recetas/wiki/Hummus-con-zanahoria-cocida)
 * [Judías verdes con aliño de aceitunas](https://github.com/crisfg86/recetas/wiki/Jud%C3%ADas-verdes-con-ali%C3%B1o-de-aceitunas)
+* [Kebab](https://github.com/crisfg86/recetas/wiki/Kebab)
 * [Lazos de hojaldre, panceta y espárragos](https://github.com/crisfg86/recetas/wiki/Lazos-de-hojaldre,-panceta-y-esp%C3%A1rragos)
 * [Langostinos al whisky "Joe Strummer"](https://github.com/crisfg86/recetas/wiki/Langostinos-al-whisky-%22Joe-Strummer%22)
 * [Macarons de champiñón con queso y salmón 🦄](https://github.com/crisfg86/recetas/wiki/Macarons-de-champi%C3%B1ones-con-queso-y-salm%C3%B3n)
