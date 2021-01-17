@@ -20,7 +20,7 @@
 * [Costillas coreanas con pera y soja](https://github.com/crisfg86/recetas/wiki/Costillas-coreanas-con-pera-y-soja)
 * [Crema de champiñones](https://github.com/crisfg86/recetas/wiki/Crema-de-champi%C3%B1ones)
 * [Crema de lentejas](https://github.com/crisfg86/recetas/wiki/Crema-de-lentejas)
-* [Crema de romescu, manzana y avellanas](https://github.com/crisfg86/recetas/wiki/Crema-de-romescu,-manzana-y-avellanas)
+* [Crema de romanescu, manzana y avellanas](https://github.com/crisfg86/recetas/wiki/Crema-de-romescu,-manzana-y-avellanas)
 * [Dorada con setas y piñones](https://github.com/crisfg86/recetas/wiki/Dorada-con-setas-y-pi%C3%B1ones)
 * [Ensalada césar](https://github.com/crisfg86/recetas/wiki/Ensalada-c%C3%A9sar)
 * [Ensalada de espárragos y salmón](https://github.com/crisfg86/recetas/wiki/Ensalada-de-esp%C3%A1rragos-con-salm%C3%B3n)
