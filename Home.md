@@ -64,6 +64,7 @@
 * [Pollo Kiev](https://github.com/crisfg86/recetas/wiki/Pollo-Kiev)
 * [Pollo pibil](https://github.com/crisfg86/recetas/wiki/Pollo-pibil)
 * [Rosti de patata](https://github.com/crisfg86/recetas/wiki/Rosti-de-patata)
+* [Salmón al horno estilo Antonio Jiménez](https://github.com/crisfg86/recetas/wiki/Salm%C3%B3n-al-horno-estilo-Antonio-Jim%C3%A9nez)
 * [Salmonetes al horno](https://github.com/crisfg86/recetas/wiki/Salmonetes-al-horno-con-verduras-de-invierno)
 * [Salsa pesto](https://github.com/crisfg86/recetas/wiki/Salsa-pesto)
 * [Salteado oriental de pollo con ajos tiernos](https://github.com/crisfg86/recetas/wiki/Salteado-oriental-de-pollo-con-ajos-tiernos)
