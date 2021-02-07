@@ -18,6 +18,7 @@
 * [Champiñones thai a la barbacoa](https://github.com/crisfg86/recetas/wiki/Champi%C3%B1ones-thai-a-la-barbacoa)
 * [Costillar de cordero asado](https://github.com/crisfg86/recetas/wiki/Costillar-de-cordero-asado)
 * [Costillas coreanas con pera y soja](https://github.com/crisfg86/recetas/wiki/Costillas-coreanas-con-pera-y-soja)
+* [Crema de acelgas con lacón](https://github.com/crisfg86/recetas/wiki/Crema-de-acelgas-con-jam%C3%B3n)
 * [Crema de champiñones](https://github.com/crisfg86/recetas/wiki/Crema-de-champi%C3%B1ones)
 * [Crema de lentejas](https://github.com/crisfg86/recetas/wiki/Crema-de-lentejas)
 * [Crema de romanescu, manzana y avellanas](https://github.com/crisfg86/recetas/wiki/Crema-de-romescu,-manzana-y-avellanas)
