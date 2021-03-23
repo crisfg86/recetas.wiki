@@ -27,6 +27,7 @@
 * [Ensalada césar](https://github.com/crisfg86/recetas/wiki/Ensalada-c%C3%A9sar)
 * [Ensalada de espárragos y salmón](https://github.com/crisfg86/recetas/wiki/Ensalada-de-esp%C3%A1rragos-con-salm%C3%B3n)
 * [Ensalada de espinacas con caracolas rellenas de ricota y albahaca](https://github.com/crisfg86/recetas/wiki/Ensalada-de-espinacas-con-caracolas-rellenas-de-ricota-y-albahaca)
+* [Ensalada de fresas, espinacas y queso de cabra](https://github.com/crisfg86/recetas/wiki/ensalada-fresas-espinacas)
 * [Ensalada de higos y feta](https://github.com/crisfg86/recetas/wiki/Ensalada-de-hijos,-feta-y-romero)
 * [Ensalada de judías verdes con aliño de mantequilla](https://github.com/crisfg86/recetas/wiki/Ensalada-de-jud%C3%ADas-verdes-con-ali%C3%B1o-de-mantequilla)
 * [Escabeche de pavo para ensalada](https://github.com/crisfg86/recetas/wiki/Escabeche-de-pavo-para-ensalada)
