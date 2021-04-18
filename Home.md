@@ -52,6 +52,7 @@
 * [Lazos de hojaldre, panceta y espárragos](https://github.com/crisfg86/recetas/wiki/Lazos-de-hojaldre,-panceta-y-esp%C3%A1rragos)
 * [Langostinos al whisky "Joe Strummer"](https://github.com/crisfg86/recetas/wiki/Langostinos-al-whisky-%22Joe-Strummer%22)
 * [Macarons de champiñón con queso y salmón 🦄](https://github.com/crisfg86/recetas/wiki/Macarons-de-champi%C3%B1ones-con-queso-y-salm%C3%B3n)
+* [Malfatti de espinacas y ricotta](https://github.com/crisfg86/recetas/wiki/Malfatti-de-espinacas-y-ricotta)
 * [Masa de tartaletas](https://github.com/crisfg86/recetas/wiki/Masa-de-tartaletas)
 * [Merluza al horno con salsa de tomate](https://github.com/crisfg86/recetas/wiki/Merluza-con-tomate-al-horno)
 * [Merluza con mojo de perejil](https://github.com/crisfg86/recetas/wiki/Merluza-con-mojo-de-perejil)
