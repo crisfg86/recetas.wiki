@@ -17,6 +17,7 @@
 * [Champiñones crudos en ensalda](https://github.com/crisfg86/recetas/wiki/Champi%C3%B1ones-crudos-en-ensalada-con-idiaz%C3%A1bal)
 * [Champiñones rellenos de atún y gambas](https://github.com/crisfg86/recetas/wiki/Champi%C3%B1ones-rellenos-de-at%C3%BAn-y-gambas)
 * [Champiñones thai a la barbacoa](https://github.com/crisfg86/recetas/wiki/Champi%C3%B1ones-thai-a-la-barbacoa)
+* [Conejo al ajilo] (https://github.com/crisfg86/recetas/wiki/Conejo-al-ajillo)
 * [Costillar de cordero asado](https://github.com/crisfg86/recetas/wiki/Costillar-de-cordero-asado)
 * [Costillas coreanas con pera y soja](https://github.com/crisfg86/recetas/wiki/Costillas-coreanas-con-pera-y-soja)
 * [Crema de acelgas con lacón](https://github.com/crisfg86/recetas/wiki/Crema-de-acelgas-con-jam%C3%B3n)
