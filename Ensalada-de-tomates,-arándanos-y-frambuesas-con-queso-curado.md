@@ -17,7 +17,7 @@ Además
 100 g de queso curado al gusto (yo usé Comté de 36 meses)
 Unas hojas de tomillo fresco (opcional)
 
-### Instrucciones
+### Preparación
 
 1. Preparar la vinagreta, aplastando el tomillo con un poco de sal en un mortero, añadir los 50 ml del vinagre escogido y aplastar un poco más. Dejar reposar unos 15 minutos, aplastando dos o tres veces más en el proceso.
 2. Colar el vinagre y apretar un poco las hojas con una cuchara para sacar toda la esencia. Mezclar la cantidad de vinagre deseada -se puede guardar el resto en un tarrito en la nevera- con el aceite, sal y pimienta.
