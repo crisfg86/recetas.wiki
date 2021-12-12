@@ -3,4 +3,4 @@ Receta de pincho de kebab -> https://www.youtube.com/watch?v=iCWgbf49D_Y
 
 # Tortillas
 
-## Ingredientes para un hornazo de 1.5kg aprox
+## Ingredientes
